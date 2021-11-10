@@ -48,7 +48,7 @@ Welcome to the Ex2-Unity-Part1 wiki!
 
 * DistroyOnTrigger2D
 
-     הסקריפט מוריד לשחקן את החיים בכל התנגשות ואם השחקן מת אז הוא מושמד ועובר לסצינה של GameOver.
+       הסקריפט מוריד לשחקן את החיים בכל התנגשות ואם השחקן מת אז הוא מושמד ועובר לסצינה של GameOver.
 
 * ShieldThePlayer
 
