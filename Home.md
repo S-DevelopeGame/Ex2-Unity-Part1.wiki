@@ -1,4 +1,6 @@
-Welcome to the Ex2-Unity-Part1 wiki!
+<div lang="he" dir="rtl">
+
+# הסבר על השינויים בפרוייקט
 
 
 
@@ -59,3 +61,6 @@ Welcome to the Ex2-Unity-Part1 wiki!
 * GameOver
 
 * MainGame
+
+
+</div>
